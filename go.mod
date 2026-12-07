@@ -1,4 +1,4 @@
-module github.com/imfing/hextra-starter-template
+module github.com/lucmazon/lesaventuriersdujeu23
 
 go 1.21
 

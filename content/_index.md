@@ -1,5 +1,6 @@
 ---
 title: Les aventuriers du jeu
+description: "Soirées jeux de société une fois par mois à Nouzerines, Bussière-Saint-Georges et Saint-Marien (Creuse), de 18 h à 23 h."
 toc: false
 ---
 
@@ -30,12 +31,10 @@ Horaires : 18H à 23H
 - 7 novembre : Nouzerines
 - 5 décembre : Bussière-Saint-Georges
 
-## Ludothèque
+## Nos jeux
 
-Les jeux disponibles de l’association sont ici :
-
-
+Les jeux de l’association sont sur MyLudo.
 
 {{< cards >}}
-  {{< card link="games" title="Jeux" >}}
+  {{< card link="https://www.myludo.fr/#!/profil/les-aventuriers-du-jeu-123245" title="Les aventuriers du jeu sur MyLudo" subtitle="Voir les jeux disponibles" icon="external-link" >}}
 {{< /cards >}}

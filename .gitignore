@@ -1,7 +1,15 @@
-# Hugo output
-public/
-resources/
+# Hugo
+/public/
+/resources/
 .hugo_build.lock
+hugo_stats.json
+
+# Jekyll (ancien générateur)
+/_site/
+.jekyll-cache/
+.jekyll-metadata
+/vendor/
+Gemfile.lock
 
 # Editor
 .vscode/

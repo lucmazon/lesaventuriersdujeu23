@@ -1,3 +1,8 @@
+---
+title: Statuts
+description: "Statuts de l’association loi 1901 Les aventuriers du jeu, siège à Nouzerines (Creuse)."
+---
+
 **STATUTS DÉFINITIFS DE L’ASSOCIATION LES AVENTURIERS DU JEU au 06 décembre 2025**
 
 **ARTICLE 1 : Constitution et dénomination**

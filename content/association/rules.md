@@ -1,6 +1,7 @@
 ---
 title: "Règlement intérieur"
 date: 2025-12-05T21:32:44+01:00
+description: "Règlement intérieur de l’association Les aventuriers du jeu : cotisation, accueil des nouveaux adhérents et prêt de jeux."
 ---
 
 **Règlement intérieur de l’association « Les aventuriers du jeu » \- 06/12/2025**
