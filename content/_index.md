@@ -12,24 +12,28 @@ Nous organisons des soirées jeux une fois par mois, (normalement) le premier sa
 
 L'association apporte des jeux, et vous pouvez ramener les vôtres également. Chacun rapporte à boire et à manger, et on se partage tout ça, dans la joie et la bonne humeur !
 
+### NOUVEAUTÉ 2027 !
+
+À venir…
+
 ## Prochaines séances
 
-![portrait](affiche_2026.png)
+![portrait](affiche_2027.png)
 
 Horaires : 18H à 23H
 
-- 3 janvier : Saint Marien
-- 7 février : Nouzerines
-- 7 mars : Bussière-Saint-Georges
-- 11 avril : Saint Marien
-- 2 mai : Nouzerines
-- 6 juin : Bussière-Saint-Georges
-- 4 juillet : Saint Marien
-- 1 août : Nouzerines
-- 5 septembre : Bussière-Saint-Georges
-- 3 octobre : Saint Marien
-- 7 novembre : Nouzerines
-- 5 décembre : Bussière-Saint-Georges
+- 2 janvier : Saint Marien
+- 6 février : Nouzerines
+- 6 mars : Bussière-Saint-Georges
+- 3 avril : Saint Marien
+- 1 mai : Nouzerines
+- 5 juin : Bussière-Saint-Georges
+- 3 juillet : Saint Marien
+- 7 août : Nouzerines
+- 4 septembre : Bussière-Saint-Georges
+- 2 octobre : Saint Marien
+- 6 novembre : Nouzerines
+- 4 décembre : Bussière-Saint-Georges
 
 ## Nos jeux
 
