@@ -14,26 +14,13 @@ L'association apporte des jeux, et vous pouvez ramener les vôtres également. C
 
 ### NOUVEAUTÉ 2027 !
 
-À venir…
+Cette année, nous ajoutons des séances, tous les troisièmes dimanches de chaque mois, de 14h à 18h, à la salle d'activités de Nouzerines. Nous espérons que ce format vous plaira.
 
 ## Prochaines séances
 
 ![portrait](affiche_2027.png)
 
-Horaires : 18H à 23H
-
-- 2 janvier : Saint Marien
-- 6 février : Nouzerines
-- 6 mars : Bussière-Saint-Georges
-- 3 avril : Saint Marien
-- 1 mai : Nouzerines
-- 5 juin : Bussière-Saint-Georges
-- 3 juillet : Saint Marien
-- 7 août : Nouzerines
-- 4 septembre : Bussière-Saint-Georges
-- 2 octobre : Saint Marien
-- 6 novembre : Nouzerines
-- 4 décembre : Bussière-Saint-Georges
+{{< agenda >}}
 
 ## Nos jeux
 

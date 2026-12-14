@@ -1,0 +1,328 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Les aventuriers du jeu//Agenda 2027//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Les aventuriers du jeu
+X-WR-TIMEZONE:Europe/Paris
+X-WR-CALDESC:Soirées jeux (18h-23h, en alternance) et après-midi jeux (3e
+  dimanche, 14h-18h, Nouzerines), 2027. https://lesaventuriersdujeu23.fr/
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:soiree-jeux-20270102@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270102T180000
+DTEND;TZID=Europe/Paris:20270102T230000
+SUMMARY:Soirée jeux — Saint Marien
+LOCATION:Saint Marien, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Saint Marien. Repas partagé : chacun apporte à boire et à manger
+ . https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20270117@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270117T140000
+DTEND;TZID=Europe/Paris:20270117T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20270206@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270206T180000
+DTEND;TZID=Europe/Paris:20270206T230000
+SUMMARY:Soirée jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Nouzerines. Repas partagé : chacun apporte à boire et à manger. 
+ https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20270221@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270221T140000
+DTEND;TZID=Europe/Paris:20270221T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20270306@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270306T180000
+DTEND;TZID=Europe/Paris:20270306T230000
+SUMMARY:Soirée jeux — Bussière-Saint-Georges
+LOCATION:Bussière-Saint-Georges, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Bussière-Saint-Georges. Repas partagé : chacun apporte à boire e
+ t à manger. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20270321@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270321T140000
+DTEND;TZID=Europe/Paris:20270321T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20270403@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270403T180000
+DTEND;TZID=Europe/Paris:20270403T230000
+SUMMARY:Soirée jeux — Saint Marien
+LOCATION:Saint Marien, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Saint Marien. Repas partagé : chacun apporte à boire et à manger
+ . https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20270418@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270418T140000
+DTEND;TZID=Europe/Paris:20270418T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20270501@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270501T180000
+DTEND;TZID=Europe/Paris:20270501T230000
+SUMMARY:Soirée jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Nouzerines. Repas partagé : chacun apporte à boire et à manger. 
+ https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20270516@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270516T140000
+DTEND;TZID=Europe/Paris:20270516T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20270605@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270605T180000
+DTEND;TZID=Europe/Paris:20270605T230000
+SUMMARY:Soirée jeux — Bussière-Saint-Georges
+LOCATION:Bussière-Saint-Georges, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Bussière-Saint-Georges. Repas partagé : chacun apporte à boire e
+ t à manger. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20270620@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270620T140000
+DTEND;TZID=Europe/Paris:20270620T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20270703@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270703T180000
+DTEND;TZID=Europe/Paris:20270703T230000
+SUMMARY:Soirée jeux — Saint Marien
+LOCATION:Saint Marien, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Saint Marien. Repas partagé : chacun apporte à boire et à manger
+ . https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20270718@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270718T140000
+DTEND;TZID=Europe/Paris:20270718T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20270807@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270807T180000
+DTEND;TZID=Europe/Paris:20270807T230000
+SUMMARY:Soirée jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Nouzerines. Repas partagé : chacun apporte à boire et à manger. 
+ https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20270815@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270815T140000
+DTEND;TZID=Europe/Paris:20270815T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20270904@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270904T180000
+DTEND;TZID=Europe/Paris:20270904T230000
+SUMMARY:Soirée jeux — Bussière-Saint-Georges
+LOCATION:Bussière-Saint-Georges, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Bussière-Saint-Georges. Repas partagé : chacun apporte à boire e
+ t à manger. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20270919@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20270919T140000
+DTEND;TZID=Europe/Paris:20270919T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20271002@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20271002T180000
+DTEND;TZID=Europe/Paris:20271002T230000
+SUMMARY:Soirée jeux — Saint Marien
+LOCATION:Saint Marien, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Saint Marien. Repas partagé : chacun apporte à boire et à manger
+ . https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20271017@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20271017T140000
+DTEND;TZID=Europe/Paris:20271017T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20271106@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20271106T180000
+DTEND;TZID=Europe/Paris:20271106T230000
+SUMMARY:Soirée jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Nouzerines. Repas partagé : chacun apporte à boire et à manger. 
+ https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20271121@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20271121T140000
+DTEND;TZID=Europe/Paris:20271121T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-jeux-20271204@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20271204T180000
+DTEND;TZID=Europe/Paris:20271204T230000
+SUMMARY:Soirée jeux — Bussière-Saint-Georges
+LOCATION:Bussière-Saint-Georges, Creuse, France
+DESCRIPTION:Soirée jeux de société des Aventuriers du jeu\, de 18h à 23
+ h\, à Bussière-Saint-Georges. Repas partagé : chacun apporte à boire e
+ t à manger. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:apres-midi-jeux-20271219@lesaventuriersdujeu23.fr
+DTSTAMP:20261214T074700Z
+DTSTART;TZID=Europe/Paris:20271219T140000
+DTEND;TZID=Europe/Paris:20271219T180000
+SUMMARY:Après-midi jeux — Nouzerines
+LOCATION:Nouzerines, Creuse, France
+DESCRIPTION:Après-midi jeux de société des Aventuriers du jeu\, de 14h 
+ à 18h\, à Nouzerines. https://lesaventuriersdujeu23.fr/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -14,3 +14,7 @@ Gemfile.lock
 # Editor
 .vscode/
 .idea/
+
+# Node
+node_modules/
+assets/fullcalendar/

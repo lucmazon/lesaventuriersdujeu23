@@ -1,0 +1,46 @@
+{{ with resources.Get "fullcalendar/temporal-polyfill.global.js" }}
+  {{ $temporal := . | minify | fingerprint }}
+  <script src="{{ $temporal.Permalink }}"
+          integrity="{{ $temporal.Data.Integrity }}"
+          crossorigin="anonymous"></script>
+{{ else }}
+  {{ errorf "calendar_imports: fullcalendar/temporal-polyfill.global.js introuvable. Lancez npm install." }}
+{{ end }}
+{{ with resources.Get "fullcalendar/all.global.js" }}
+  {{ $fullcalendar := . | minify | fingerprint }}
+  <script src="{{ $fullcalendar.Permalink }}"
+          integrity="{{ $fullcalendar.Data.Integrity }}"
+          crossorigin="anonymous"></script>
+{{ else }}
+  {{ errorf "calendar_imports: fullcalendar/all.global.js introuvable. Lancez npm install." }}
+{{ end }}
+{{ with resources.Get "fullcalendar/locales/fr.global.js" }}
+  {{ $french := . | minify | fingerprint }}
+  <script src="{{ $french.Permalink }}"
+          integrity="{{ $french.Data.Integrity }}"
+          crossorigin="anonymous"></script>
+{{ end }}
+{{ with resources.Get "fullcalendar/themes/breezy/global.js" }}
+  {{ $breezy := . | minify | fingerprint }}
+  <script src="{{ $breezy.Permalink }}"
+          integrity="{{ $breezy.Data.Integrity }}"
+          crossorigin="anonymous"></script>
+{{ end }}
+{{ with resources.Get "fullcalendar/skeleton.css" }}
+  {{ $skeleton := . | minify | fingerprint }}
+  <link href="{{ $skeleton.Permalink }}"
+        integrity="{{ $skeleton.Data.Integrity }}"
+        rel="stylesheet">
+{{ end }}
+{{ with resources.Get "fullcalendar/themes/breezy/theme.css" }}
+  {{ $theme := . | minify | fingerprint }}
+  <link href="{{ $theme.Permalink }}"
+        integrity="{{ $theme.Data.Integrity }}"
+        rel="stylesheet">
+{{ end }}
+{{ with resources.Get "fullcalendar/themes/breezy/palettes/emerald.css" }}
+  {{ $palette := . | minify | fingerprint }}
+  <link href="{{ $palette.Permalink }}"
+        integrity="{{ $palette.Data.Integrity }}"
+        rel="stylesheet">
+{{ end }}

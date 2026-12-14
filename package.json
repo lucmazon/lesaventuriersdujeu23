@@ -1,0 +1,11 @@
+{
+  "name": "lesaventuriersdujeu23",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/vendorFullcalendar.js"
+  },
+  "dependencies": {
+    "fullcalendar": "7.0.0",
+    "temporal-polyfill": "1.0.1"
+  }
+}

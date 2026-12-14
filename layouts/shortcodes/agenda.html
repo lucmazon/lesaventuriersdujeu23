@@ -1,0 +1,108 @@
+{{ partial "calendar_imports.html" . }}
+
+<p>
+  <a href="{{ "agenda.ics" | relURL }}" download="agenda-les-aventuriers-du-jeu.ics">Télécharger l’agenda</a>
+  pour l’importer dans votre calendrier (Thunderbird, Google Agenda, etc.).
+</p>
+
+<div id="agenda-calendar" class="agenda-calendar not-prose" data-color-scheme="light"></div>
+
+<script>
+(function () {
+  const calendarEl = document.getElementById("agenda-calendar");
+  const agendaUrl = '{{ "agenda.ics" | relURL }}';
+
+  function syncColorScheme() {
+    const dark = document.documentElement.classList.contains("dark");
+    calendarEl.setAttribute("data-color-scheme", dark ? "dark" : "light");
+  }
+
+  syncColorScheme();
+  new MutationObserver(syncColorScheme).observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["class"]
+  });
+
+  function unescapeIcs(value) {
+    return value
+      .replace(/\\n/g, "\n")
+      .replace(/\\,/g, ",")
+      .replace(/\\;/g, ";")
+      .replace(/\\\\/g, "\\");
+  }
+
+  function icsDate(value) {
+    const match = String(value).match(/(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})/);
+    if (!match) {
+      return value;
+    }
+    return match[1] + "-" + match[2] + "-" + match[3] + "T" + match[4] + ":" + match[5] + ":" + match[6];
+  }
+
+  function parseIcs(text) {
+    const unfolded = text.replace(/\r\n[ \t]/g, "").replace(/\n[ \t]/g, "");
+    return unfolded.split("BEGIN:VEVENT").slice(1).map(function (block) {
+      const body = block.split("END:VEVENT")[0];
+      const fields = {};
+      body.split(/\r?\n/).forEach(function (line) {
+        const index = line.indexOf(":");
+        if (index === -1) {
+          return;
+        }
+        const name = line.slice(0, index).split(";")[0];
+        fields[name] = line.slice(index + 1);
+      });
+      return {
+        title: unescapeIcs(fields.SUMMARY || ""),
+        start: icsDate(fields.DTSTART || ""),
+        end: icsDate(fields.DTEND || ""),
+        extendedProps: {
+          location: unescapeIcs(fields.LOCATION || "")
+        }
+      };
+    }).filter(function (event) {
+      return event.title && event.start;
+    });
+  }
+
+  fetch(agendaUrl)
+    .then(function (response) {
+      if (!response.ok) {
+        throw new Error("Agenda introuvable");
+      }
+      return response.text();
+    })
+    .then(function (text) {
+      const events = parseIcs(text);
+      const now = new Date();
+      const upcoming = events
+        .map(function (event) { return event.start; })
+        .filter(function (start) { return new Date(start) >= now; })
+        .sort()[0];
+
+      const calendar = new FullCalendar.Calendar(calendarEl, {
+        locale: "fr",
+        timeZone: "Europe/Paris",
+        initialView: "listMonth",
+        initialDate: upcoming || (events[0] && events[0].start),
+        height: "auto",
+        headerToolbar: {
+          left: "prev,today,next",
+          center: "title",
+          right: "listMonth,dayGridMonth,timeGridWeek"
+        },
+        events: events,
+        eventDidMount: function (info) {
+          const location = info.event.extendedProps.location;
+          if (location) {
+            info.el.setAttribute("title", location);
+          }
+        }
+      });
+      calendar.render();
+    })
+    .catch(function () {
+      calendarEl.textContent = "L’agenda n’a pas pu être affiché. Vous pouvez tout de même le télécharger.";
+    });
+})();
+</script>
