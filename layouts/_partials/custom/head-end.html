@@ -1,0 +1,28 @@
+{{- if .IsHome -}}
+<script type="application/ld+json">
+{{- $address := dict
+  "@type" "PostalAddress"
+  "streetAddress" "Mairie, 1 place de la mairie"
+  "postalCode" "23600"
+  "addressLocality" "Nouzerines"
+  "addressRegion" "Creuse"
+  "addressCountry" "FR"
+-}}
+{{- $area := slice
+  (dict "@type" "City" "name" "Boussac")
+  (dict "@type" "AdministrativeArea" "name" "Creuse")
+-}}
+{{- $data := dict
+  "@context" "https://schema.org"
+  "@type" "NGO"
+  "name" "Les aventuriers du jeu"
+  "url" .Permalink
+  "description" (.Description | plainify)
+  "email" "lesaventuriersdujeu23@gmail.com"
+  "address" $address
+  "areaServed" $area
+  "sameAs" (slice "https://www.facebook.com/profile.php?id=61585309705562")
+-}}
+{{ $data | jsonify | safeJS }}
+</script>
+{{- end -}}

@@ -4,6 +4,9 @@ title: Les aventuriers du jeu
 defaultContentLanguage: fr
 languageCode: fr-fr
 enableRobotsTXT: true
+disableKinds:
+  - taxonomy
+  - term
 
 # import hextra as module
 module:
@@ -43,7 +46,7 @@ menu:
 
 params:
   title: Les aventuriers du jeu
-  description: "Association de soirées jeux de société, une fois par mois à Nouzerines, Bussière-Saint-Georges et Saint-Marien, en Creuse."
+  description: "Association de jeux de société en Creuse, autour de Boussac. Soirées à Nouzerines, Bussière-Saint-Georges et Saint-Marien, de 18 h à 23 h."
   images:
     - affiche_2027.png
 
