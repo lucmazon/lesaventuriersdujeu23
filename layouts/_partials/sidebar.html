@@ -149,7 +149,9 @@
 </li>
 {{ else }}
 {{- $link := .URL -}}
-{{- with .PageRef -}}
+{{- with .Page -}}
+{{- $link = .RelPermalink -}}
+{{- else with .PageRef -}}
 {{- if hasPrefix . "/" -}}
 {{- $link = relLangURL (strings.TrimPrefix "/" .) -}}
 {{- end -}}

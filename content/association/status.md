@@ -1,5 +1,6 @@
 ---
 title: Statuts
+date: 2025-12-06T00:00:00+01:00
 description: "Statuts de l’association loi 1901 Les aventuriers du jeu, siège à Nouzerines (Creuse)."
 ---
 
@@ -87,6 +88,7 @@ L’Assemblée Générale, après avoir délibéré, se prononce sur le rapport 
 Elle pourvoit, au scrutin secret, à la nomination ou au renouvellement des membres du Conseil d’Administration.  
 Elle fixe aussi le montant de la cotisation annuelle.
 Les décisions de l’Assemblée sont prises à la majorité des membres présents de plus de 16 ans. Le vote par procuration est autorisé, dans la limite d’une procuration par membre présent.  
+
 **ARTICLE 12 : Rémunération**
 
 Les frais et débours occasionnés pour l’accomplissement du mandat d’administrateur peuvent être remboursés au vu des pièces justificatives. Le rapport financier présenté à l’Assemblée Générale Ordinaire doit faire mention des remboursements de frais de mission, de déplacement ou de représentation payés à des membres du Conseil d’Administration.
